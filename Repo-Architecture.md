@@ -4,9 +4,9 @@ Refer to [this link](https://www.youtube.com/watch?v=CnailTcJV_U) for a good exp
 
 ## Draft Folder structure 
 * src 
-* * /use-cases
-* * /entities
-* * /controllers 
-* * (/presenters)
-* * /data-access
-* * app.js
+  * /use-cases
+  * /entities
+  * /controllers 
+  * (/presenters)
+  * /data-access
+  * app.js
