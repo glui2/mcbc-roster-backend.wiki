@@ -15,11 +15,9 @@ Permissions:
 Attributes:
 * Ministry under care
 Permissions:
-* 
 
 ## Admin
 Permissions:
-* 
 
 ## Ministry
 Attributes:
